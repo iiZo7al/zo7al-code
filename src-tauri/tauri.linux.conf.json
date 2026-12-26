@@ -1,0 +1,11 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "bundle": {
+    "targets": ["deb", "appimage"],
+    "resources": { "../engine/node_modules/@opencode/cli-linux-x64/bin/opencode": "engine/engine" },
+    "category": "Development",
+    "shortDescription": "AI coding app",
+    "longDescription": "An AI coding app in Arabic and English, on the OpenCode engine. Not affiliated with OpenCode.",
+    "linux": { "deb": { "depends": ["git"] } }
+  }
+}

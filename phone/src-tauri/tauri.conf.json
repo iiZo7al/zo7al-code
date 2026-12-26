@@ -1,0 +1,11 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Zo7al Code",
+  "identifier": "com.zo7al.code",
+  "build": { "frontendDist": "../ui", "beforeBuildCommand": { "script": "node pages.mjs", "cwd": ".." } },
+  "app": {
+    "windows": [{ "label": "main", "title": "Zo7al Code", "transparent": true }],
+    "security": { "csp": null }
+  },
+  "bundle": { "active": true, "icon": ["icons/icon.png"], "android": { "minSdkVersion": 28 } }
+}

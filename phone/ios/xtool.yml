@@ -1,0 +1,5 @@
+version: 1
+bundleID: com.zo7al.code
+product: Zo7alCode
+infoPath: Info.plist
+iconPath: AppIcon.png

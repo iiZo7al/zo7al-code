@@ -1,0 +1,1 @@
+{ "name": "zo7al-code-phone", "private": true, "type": "module", "scripts": { "tauri": "tauri" } }

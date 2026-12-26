@@ -1,0 +1,2 @@
+import { copyFileSync, mkdirSync } from 'node:fs'; const S = process.argv[2], o = 'C:/zcode-build/ad/public';
+for (const [l, from, to] of [['ar', 120, 274], ['en', 120, 277]]) { mkdirSync(`${o}/${l}`, { recursive: true }); for (let i = from; i <= to; i++) copyFileSync(`${S}/ad/${l}-chat/${String(i).padStart(5, '0')}.jpg`, `${o}/${l}/${i}.jpg`); for (const n of ['changes', 'site', 'menu', 'from-phone', 'phone-ask', 'phone-done']) copyFileSync(`${S}/ad/${l}-${n}.png`, `${o}/${l}/${n}.png`); }

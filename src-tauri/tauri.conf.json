@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Zo7al Code",
+  "version": "0.2.0",
+  "identifier": "com.zo7al.code",
+  "build": { "frontendDist": "../dist", "devUrl": "http://localhost:1433", "beforeDevCommand": "npm run dev", "beforeBuildCommand": "npm run build" },
+  "app": {
+    "windows": [{ "label": "main", "title": "Zo7al Code", "width": 1320, "height": 860, "minWidth": 860, "minHeight": 560, "decorations": false, "center": true, "backgroundColor": "#0e0e10", "dragDropEnabled": false }],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost; frame-src http://127.0.0.1:* http://localhost:*; media-src 'self' http://127.0.0.1:*; object-src 'none'; base-uri 'none'; form-action 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.ico"],
+    "windows": { "nsis": { "installMode": "currentUser", "languages": ["Arabic", "English"], "displayLanguageSelector": false } }
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDU0MEJDREZEMjE3NEZDRUEKUldUcS9IUWgvYzBMVkd3SWxzdG93Nk1UQzF2VlZsTEQ4aHBybkd0M0tEVUhmeHZjZFI4d0lsalcK",
+      "endpoints": ["https://github.com/iiZo7al/zo7al-code/releases/latest/download/latest.json"],
+      "windows": { "installMode": "passive" }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+target/
+engine/bin/
+keys/
+*.log
+.env
+dist-setup/
+installer/gen/
+
+desktop/out/
+phone/out/
+phone/ui/
+phone/src-tauri/target/
+phone/src-tauri/gen/schemas/
+phone/src-tauri/.cargo/

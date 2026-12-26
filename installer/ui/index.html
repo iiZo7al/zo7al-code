@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><title>Zo7al Code Setup</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<svg hidden>
+  <symbol id="folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+</svg>
+<div class="win" data-at="boot">
+  <div class="stars" aria-hidden="true"><i></i><i></i></div>
+  <header data-tauri-drag-region>
+    <img src="mark.webp" width="20" height="20" alt="" draggable="false">
+    <b id="bar" data-tauri-drag-region></b><span class="grow" data-tauri-drag-region></span>
+    <button class="wb lang" id="lang"></button>
+    <button class="wb" id="min" data-l="min"><svg viewBox="0 0 12 12"><path d="M2.5 6h7"/></svg></button>
+    <button class="wb x" id="close" data-l="close"><svg viewBox="0 0 12 12"><path d="m3 3 6 6M9 3 3 9"/></svg></button>
+  </header>
+  <div class="planet" id="planet" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
+
+  <section id="s-welcome">
+    <h1>Zo7al Code</h1><p class="sub" data-t="tagline"></p>
+    <div class="card">
+      <label class="lbl" for="dir"><span data-t="where"></span><span id="need"></span></label>
+      <div class="row"><input id="dir" dir="ltr" spellcheck="false" autocomplete="off"><button class="btn" id="browse"><svg><use href="#folder"/></svg><span data-t="browse"></span></button></div>
+      <p class="hint" id="hint"><i></i><span></span></p>
+    </div>
+    <div class="foot">
+      <div class="opts">
+        <button class="opt" role="checkbox" aria-checked="true" data-opt="desk"><i><svg><use href="#check"/></svg></i><span data-t="o_desk"></span></button>
+        <button class="opt" role="checkbox" aria-checked="true" data-opt="start"><i><svg><use href="#check"/></svg></i><span data-t="o_start"></span></button>
+      </div>
+      <button class="btn main big" id="go"></button>
+    </div>
+  </section>
+
+  <section id="s-installing">
+    <div class="num"><bdi id="pct">0</bdi><small>%</small></div>
+    <p class="now" id="now" role="status"></p><p class="sub"><bdi id="mb"></bdi></p>
+    <button class="btn flat" id="cancel" data-t="cancel"></button>
+  </section>
+
+  <section id="s-done">
+    <h1 data-t="done_h"></h1><p class="sub" data-t="done_sub"></p>
+    <button class="btn main big" id="launch" data-t="launch"></button><button class="btn flat" data-quit data-t="later"></button>
+  </section>
+
+  <section id="s-error">
+    <h1 id="errH"></h1><p class="sub" id="errSub"></p>
+    <code id="errPath"></code>
+    <div class="acts"><button class="btn flat" id="copy" data-t="copy"></button><button class="btn" id="other" data-t="other"></button><button class="btn main" id="retry" data-t="retry"></button></div>
+  </section>
+
+  <section id="s-uninstall">
+    <h1 data-t="un_h"></h1><p class="sub" data-t="un_sub"></p>
+    <div class="choices" role="radiogroup">
+      <button role="radio" aria-checked="true" data-keep="1"><i></i><span><b data-t="keep"></b><small data-t="keep_sub"></small></span></button>
+      <button role="radio" aria-checked="false" data-keep="0" class="bad"><i></i><span><b data-t="wipe"></b><small id="wipeSub"></small></span></button>
+    </div>
+    <div class="acts"><button class="btn flat" data-quit data-t="stay"></button><button class="btn danger" id="uninst"></button></div>
+  </section>
+
+  <section id="s-removed"><h1 data-t="rm_h"></h1><p class="sub" id="rmSub"></p><button class="btn" data-quit data-t="close"></button></section>
+</div>
+<script src="planet.js"></script><script src="app.js"></script>
+</body>
+</html>

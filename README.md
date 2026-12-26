@@ -42,6 +42,22 @@
 
 التطبيق مجاني، بس استخدام النماذج على حسابك أو مفتاحك عند كل شركة.
 
+### البناء من الكود
+التطبيق مفتوح المصدر برخصة [MIT](LICENSE). على ويندوز تحتاج [Node.js](https://nodejs.org) 22.15 أو أحدث، و[Rust](https://rustup.rs)، وأدوات C++ من Visual Studio:
+
+```powershell
+git clone https://github.com/iiZo7al/zo7al-code.git
+cd zo7al-code
+npm ci
+npm ci --prefix engine
+npx tauri dev
+```
+
+- ملف التثبيت: `npm run setup`
+- الاختبارات: `npm run check` و`npm test`، و`cargo test --lib` داخل `src-tauri`
+- سكربتات ماك ولينكس في `desktop/`، والجوال في `phone/`، وفيها مسارات جهازي فعدّلها على جهازك
+- إذا بتنشر نسختك، غيّر `RELAY` في `src-tauri/src/remote.rs` لخادمك، ورابط التحديث ومفتاحه في `src-tauri/tauri.conf.json`
+
 ---
 
 ## English
@@ -76,6 +92,22 @@ The Mac and iPhone builds have not been tried on a real device yet.
 
 The app is free; the models run on your own account or key with each company.
 
+### Build from source
+The app is open source under the [MIT](LICENSE) licence. On Windows you need [Node.js](https://nodejs.org) 22.15 or newer, [Rust](https://rustup.rs) and the Visual Studio C++ build tools:
+
+```powershell
+git clone https://github.com/iiZo7al/zo7al-code.git
+cd zo7al-code
+npm ci
+npm ci --prefix engine
+npx tauri dev
+```
+
+- The setup file: `npm run setup`
+- Tests: `npm run check` and `npm test`, and `cargo test --lib` inside `src-tauri`
+- The Mac and Linux scripts are in `desktop/` and the phone app is in `phone/`; they hold paths from my PC, so change those to yours
+- If you publish your own version, point `RELAY` in `src-tauri/src/remote.rs` at your own server, and change the update address and key in `src-tauri/tauri.conf.json`
+
 ---
 
-<sub>Runs on the open-source OpenCode engine (MIT). Not made by, affiliated with or endorsed by OpenCode, OpenAI, Anthropic, Google, GitHub or any other company named here. Names and logos belong to their owners.</sub>
+<sub>Code: MIT, and the parts by others are listed in [LICENSES.txt](LICENSES.txt). Runs on the open-source OpenCode engine (MIT). Not made by, affiliated with or endorsed by OpenCode, OpenAI, Anthropic, Google, GitHub or any other company named here. Names and logos belong to their owners.</sub>

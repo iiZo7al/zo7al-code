@@ -1,0 +1,4 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "bundle": { "resources": { "../engine/node_modules/@opencode/cli-windows-x64/bin/opencode.exe": "engine/engine.exe" } }
+}
